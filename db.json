@@ -1,0 +1,79 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "correo": "admin@admin.com",
+      "clave": "admin123",
+      "rol": "admin"
+    },
+    {
+      "id": 2,
+      "correo": "usuario@ejemplo.com",
+      "clave": "usuario123",
+      "rol": "usuario"
+    },
+    {
+      "correo": "usuario@ejemplo.com",
+      "clave": "usuario123",
+      "rol": "usuario",
+      "id": 3
+    }
+  ],
+  "reservas": [
+    {
+      "id": 1,
+      "mesa": "1",
+      "comensales": "4",
+      "fecha": "2025-07-30",
+      "hora": "19:30",
+      "cliente": "Ana",
+      "telefono": "999888777",
+      "correo": "ana@email.com",
+      "notas": "Mesa en ventana"
+    },
+    {
+      "id": 2,
+      "mesa": "2",
+      "comensales": "2",
+      "fecha": "2025-08-01",
+      "hora": "20:00",
+      "cliente": "Luis Gómez",
+      "telefono": "987654321",
+      "correo": "luisgomez@gmail.com",
+      "notas": "Celebración de aniversario"
+    },
+    {
+      "id": 3,
+      "mesa": "3",
+      "comensales": "6",
+      "fecha": "2025-08-02",
+      "hora": "18:45",
+      "cliente": "María Torres",
+      "telefono": "923456789",
+      "correo": "maria.torres@example.com",
+      "notas": "Mesa lejos del aire acondicionado"
+    },
+    {
+      "id": 4,
+      "mesa": "1",
+      "comensales": "4",
+      "fecha": "2025-08-03",
+      "hora": "21:00",
+      "cliente": "Pedro Sánchez",
+      "telefono": "912345678",
+      "correo": "pedro.sanchez@hotmail.com",
+      "notas": "Cliente frecuente"
+    },
+    {
+      "id": 5,
+      "mesa": "2",
+      "comensales": "2",
+      "fecha": "2025-08-05",
+      "hora": "19:00",
+      "cliente": "Elena Rivas",
+      "telefono": "955123456",
+      "correo": "elena.rivas@mail.com",
+      "notas": "Mesa tranquila para reunión"
+    }
+  ]
+}
