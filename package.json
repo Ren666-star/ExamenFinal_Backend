@@ -1,11 +1,10 @@
 {
-  "name": "json-backend-react-reservas",
+  "name": "json-backend-reservas",
   "version": "1.0.0",
-  "description": "Fake API for reservas app using json-server",
   "scripts": {
-    "start": "json-server --watch db.json --port 3001"
+    "start": "json-server --watch db.json --port $PORT --host 0.0.0.0"
   },
   "dependencies": {
-    "json-server": "^0.17.0"
+    "json-server": "^0.17.4"
   }
 }
